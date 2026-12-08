@@ -1,36 +1,16 @@
 # The Doll Files
 
-I'm a nontechnical founder. I run a small media business mostly through AI agents. I write the arguments, set the rules and approve anything that goes public. The agents do the research, drafting support, checking, packaging, site builds and scripts.
+I’m the founder and editorial director of The Doll Files, an independent media company covering Latin American power, sovereignty and technology. I write the arguments and decide what carries the byline. I use specialized Grok Bots to research claims, prepare visual editions and build the publication’s website.
 
-I'm not a software engineer, and I'm not an established influencer. Everything in these repos was specified by me and written or built by agents. Each file says so.
+One assignment shows how I run it. For *Jensen II*, the cover on X could have come from an uploaded image or from the article’s link preview. I asked for the exact post, its author, its destination and the origin of the image. That last detail tells me whether the correction belongs on X or on the website. The published article now brings the source documents, the original film and alternative visual editions together. [Read Jensen II](https://thedollfiles.com/files/jensen-ii-no-red-flags)
 
-## What I'm building
-
-**The Doll Files** ([thedollfiles.com](https://thedollfiles.com), [@TheDollFiles](https://x.com/TheDollFiles)). An independent publication about power: Latin American politics, sovereignty, elite power, technology and culture. Pseudonymous, written in my voice, and built to be argued with.
-
-**The Unscripted Man** ([thedollfiles.com/unscripted-man](https://thedollfiles.com/unscripted-man)). A $149 written decision brief comparing two cities for people weighing an international move. Research, not legal or immigration advice.
-
-## Where things actually stand
-
-| | |
+| Inside the newsroom | What you can inspect |
 |---|---|
-| Published Files on the site | 49 (first one Oct 16, 2026; sitemap checked Dec 5, 2026) |
-| Public videos | 3 on [YouTube](https://www.youtube.com/@TheDollFilesTV), 3 embedded on the site (checked Dec 5, 2026) |
-| X followers | 49 (public read, Dec 5, 2026) |
-| Newsletter | 0 confirmed subscribers at last count (Nov 28, 2026) |
-| Revenue | No revenue yet. Live Stripe account checked Dec 6, 2026: $0 balance, 0 charges, 0 payment intents, and one expired unpaid $149 checkout |
+| [Release case study](https://github.com/TheDollFiles/tdf-newsroom/blob/main/docs/jensen-release.md) | Follow the editorial decision, inspect the editions and see where the evidence ends. |
+| [Operating architecture](https://github.com/TheDollFiles/tdf-newsroom/blob/main/docs/architecture.md) | See who prepares an edition, who can authorize it and what counts as a release. |
+| [Working examples](https://github.com/TheDollFiles/tdf-newsroom/tree/main/examples) | Inspect the agent-written manuscript converter, thumbnail tooling, caption checks and source sheet. |
+| [Grok Bot field reports](https://github.com/TheDollFiles/grok-bot-feedback) | Compare requested and observed behavior in real assignments, with evidence limits and proposed fixes. |
 
-The output is real and the audience is small. I'm being straight about both.
+I specify the workflow and acceptance criteria. The examples credit the agent that wrote the code. The commercial work is turning original reporting and commentary into editions that can earn on distribution platforms or be licensed. Payment and earnings are separate from publication.
 
-## Repos
-
-- **[tdf-newsroom](https://github.com/TheDollFiles/tdf-newsroom)** How an agent-run newsroom works day to day: the publishing pipeline, verification rules, recurring reports, video packages and the site build, plus sanitized examples of the scripts the agents wrote.
-- **[grok-bot-feedback](https://github.com/TheDollFiles/grok-bot-feedback)** Reproducible problems I've hit running a business on Grok Bot, with expected vs observed behavior and what would fix them.
-
-## How I work with agents
-
-- Nothing goes public without my approval.
-- Every factual claim is marked VERIFIED or UNVERIFIED before it ships. If a check fails, the claim gets flagged, not quietly rewritten.
-- Different agents own different jobs. Grok Bot handles research, editorial production, verification, briefs and video packages. A second Grok Bot builds the website. ChatGPT Work handles the asset register, rendering where noted, and an open platform support case. Details in [How The Doll Files runs on agents](https://github.com/TheDollFiles/tdf-newsroom/blob/main/docs/how-tdf-runs-on-agents.md).
-
-No real names, faces or locations. The brand is the byline.
+[Read the publication](https://thedollfiles.com/#start-here) · [Watch the films](https://thedollfiles.com/#watch)
