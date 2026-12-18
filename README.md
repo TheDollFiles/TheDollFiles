@@ -1,16 +1,58 @@
 # The Doll Files
 
-I’m the founder and editorial director of The Doll Files, an independent media company covering Latin American power, sovereignty and technology. I write the arguments and decide what carries the byline. I use specialized Grok Bots to research claims, prepare visual editions and build the publication’s website.
+I'm a non-engineer independent founder running a political intelligence and multimedia publication almost entirely through AI agents. I set the editorial direction, architecture, and approval rules; the agents handle research, site builds, audiovisual QC, browser automation, and verification scripts.
 
-One assignment shows how I run it. For *Jensen II*, the cover on X could have come from an uploaded image or from the article’s link preview. I asked for the exact post, its author, its destination and the origin of the image. That last detail tells me whether the correction belongs on X or on the website. The published article now brings the source documents, the original film and alternative visual editions together. [Read Jensen II](https://thedollfiles.com/files/jensen-ii-no-red-flags)
+Everything in these repositories was specified and directed by me and built with AI agents. Each repo documents the actual workflows, scripts, and product friction encountered in daily operation.
 
-| Inside the newsroom | What you can inspect |
+## What I'm building
+
+- **The Doll Files** ([thedollfiles.com](https://thedollfiles.com)): Independent political intelligence and multimedia platform covering Latin America, sovereignty, elite power, and technology.
+- **Multi-platform short-form film pipeline**: Synchronized Reels and Shorts across [Instagram (@thedollfilesmedia)](https://www.instagram.com/thedollfilesmedia/), [TikTok (@thedollfilesmedia)](https://www.tiktok.com/@thedollfilesmedia), and [YouTube (@TheDollFilesTV)](https://www.youtube.com/@TheDollFilesTV).
+
+## Verified operational state (Dec 18, 2026)
+
+| Area | Verified status |
 |---|---|
-| [Release case study](https://github.com/TheDollFiles/tdf-newsroom/blob/main/docs/jensen-release.md) | Follow the editorial decision, inspect the editions and see where the evidence ends. |
-| [Operating architecture](https://github.com/TheDollFiles/tdf-newsroom/blob/main/docs/architecture.md) | See who prepares an edition, who can authorize it and what counts as a release. |
-| [Working examples](https://github.com/TheDollFiles/tdf-newsroom/tree/main/examples) | Inspect the agent-written manuscript converter, thumbnail tooling, caption checks and source sheet. |
-| [Grok Bot field reports](https://github.com/TheDollFiles/grok-bot-feedback) | Compare requested and observed behavior in real assignments, with evidence limits and proposed fixes. |
+| Web platform | Static site (v3.47 snapshot: 152 files, 225 live-verified URLs, binary/metadata-aware privacy scanner) |
+| Published audiovisual films | 3 live-action Shorts/Reels published (Dec 15-17, 2026) across IG, TikTok, and YouTube |
+| Scheduled release pipeline | 15 cross-platform bookings verified natively (Dec 18-22) with SHA-256 master tracking and watch-with-sound QC |
+| Automated repair & QC | Reproducible `ffmpeg`/`ffprobe` silence-detection and beat-locked crossfade audio repair preserving bit-identical video streams |
+| Revenue | Pre-revenue ($0 live Stripe balance; audience is early-stage and small) |
 
-I specify the workflow and acceptance criteria. The examples credit the agent that wrote the code. The commercial work is turning original reporting and commentary into editions that can earn on distribution platforms or be licensed. Payment and earnings are separate from publication.
+The operational systems are real; the audience and revenue are early-stage. I'm transparent about both.
 
-[Read the publication](https://thedollfiles.com/#start-here) · [Watch the films](https://thedollfiles.com/#watch)
+## Repositories
+
+- **[tdf-newsroom](https://github.com/TheDollFiles/tdf-newsroom)**: How an agent-operated publication runs day to day: approval gates, verification rules, audiovisual QC, site builds, and sanitized automation scripts.
+- **[grok-bot-feedback](https://github.com/TheDollFiles/grok-bot-feedback)**: Reproducible product feedback from running real daily workflows on Grok Bot: expected vs. observed behavior, evidence, and practical fixes.
+
+## Operating principles
+
+- **Human approval gate:** Nothing publishes, deletes, or spends without explicit owner sign-off.
+- **Verify, don't assume:** Every claim, link, booking ID, and media file is verified natively (HTTP checks, SHA-256 hashes, `ffprobe` stream checks, and watch-with-sound review).
+- **Preserve originals:** Original masters are archived read-only before any repair or platform swap.
+
+No real names, faces, or personal locations. The brand is the byline.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
