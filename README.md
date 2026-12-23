@@ -1,58 +1,35 @@
-# The Doll Files
+# The Doll Files — AI-native political intelligence & multimedia
 
-I'm a non-engineer independent founder running a political intelligence and multimedia publication almost entirely through AI agents. I set the editorial direction, architecture, and approval rules; the agents handle research, site builds, audiovisual QC, browser automation, and verification scripts.
+I am an independent founder, AI workflow designer and professional AI evaluator. I build operating systems for a real publication: setting editorial direction, defining agent tasks, specifying requirements, testing outputs, and maintaining approval and verification gates. The code and scripts here are AI-assisted, developed under my direction.
 
-Everything in these repositories was specified and directed by me and built with AI agents. Each repo documents the actual workflows, scripts, and product friction encountered in daily operation.
+The Doll Files covers Latin American politics, institutional power, sovereignty and technology. I use Grok Bot alongside other AI systems for research, audiovisual production, browser-based release operations and technical verification.
 
-## What I'm building
+## Shipped work
 
-- **The Doll Files** ([thedollfiles.com](https://thedollfiles.com)): Independent political intelligence and multimedia platform covering Latin America, sovereignty, elite power, and technology.
-- **Multi-platform short-form film pipeline**: Synchronized Reels and Shorts across [Instagram (@thedollfilesmedia)](https://www.instagram.com/thedollfilesmedia/), [TikTok (@thedollfilesmedia)](https://www.tiktok.com/@thedollfilesmedia), and [YouTube (@TheDollFilesTV)](https://www.youtube.com/@TheDollFilesTV).
-
-## Verified operational state (Dec 18, 2026)
-
-| Area | Verified status |
+| Work | Evidence |
 |---|---|
-| Web platform | Static site (v3.47 snapshot: 152 files, 225 live-verified URLs, binary/metadata-aware privacy scanner) |
-| Published audiovisual films | 3 live-action Shorts/Reels published (Dec 15-17, 2026) across IG, TikTok, and YouTube |
-| Scheduled release pipeline | 15 cross-platform bookings verified natively (Dec 18-22) with SHA-256 master tracking and watch-with-sound QC |
-| Automated repair & QC | Reproducible `ffmpeg`/`ffprobe` silence-detection and beat-locked crossfade audio repair preserving bit-identical video streams |
-| Revenue | Pre-revenue ($0 live Stripe balance; audience is early-stage and small) |
+| Live publication | [The Doll Files](https://thedollfiles.com) — seven films on the website as of Dec 23, 2026 |
+| Agent-operated newsroom | [tdf-newsroom](https://github.com/TheDollFiles/tdf-newsroom) — production documentation, approvals, sanitized automation examples and verification |
+| Audiovisual quality control | [Audio inspection and repair utility](https://github.com/TheDollFiles/tdf-newsroom/blob/main/scripts/audio_qc_and_repair.sh) — SHA-256, stream checks, silence detection, loudness and targeted repair with video stream copying |
+| Privacy and release integrity | [Verification architecture](https://github.com/TheDollFiles/tdf-newsroom/blob/main/docs/privacy-and-link-verification.md) — metadata/text scanning, positive controls, checksummed snapshots and live link checks |
+| Grok Bot field feedback | [grok-bot-feedback](https://github.com/TheDollFiles/grok-bot-feedback) — eight operator-side issue reports, expected versus observed behavior, evidence limitations and proposed improvements |
 
-The operational systems are real; the audience and revenue are early-stage. I'm transparent about both.
+The December 23 production register records 20 approved film masters passing automated full decode and technical continuity checks. Human end-to-end listening and some platform placements remain outstanding. Technical verification is not the same as perceptual approval or publication. This describes an early-stage solo operation, not audience reach or commercial scale.
 
-## Repositories
+My background includes compensated AI evaluation, focused on instruction adherence, judgment and evidence-based feedback. I approach AI operations as an operator and evaluator, not as a software engineer.
 
-- **[tdf-newsroom](https://github.com/TheDollFiles/tdf-newsroom)**: How an agent-operated publication runs day to day: approval gates, verification rules, audiovisual QC, site builds, and sanitized automation scripts.
-- **[grok-bot-feedback](https://github.com/TheDollFiles/grok-bot-feedback)**: Reproducible product feedback from running real daily workflows on Grok Bot: expected vs. observed behavior, evidence, and practical fixes.
+## What I want to build and test with Grok
+
+- Evidence-first political intelligence: dated research briefs with original sources, translations, explicit uncertainty and human editorial approval.
+- Agentic release operations: reconcile platform inventories, verify the exact approved master, detect wrong-account states and stop at authorization gates.
+- Reproducible QA tooling: improve and test media inspection and privacy tooling with synthetic assets and documented regression cases.
+- Competitive evaluation: compare identical non-confidential tasks across available models, capturing task success, source support, instruction adherence, recovery behavior and available usage attribution.
+- Product feedback: turn reproducible failures into sanitized reports, with expected and actual behavior, evidence and retest criteria.
+
+[Detailed evaluation and build plan](https://github.com/TheDollFiles/tdf-newsroom/blob/main/docs/grok-builder-portfolio.md)
 
 ## Operating principles
 
-- **Human approval gate:** Nothing publishes, deletes, or spends without explicit owner sign-off.
-- **Verify, don't assume:** Every claim, link, booking ID, and media file is verified natively (HTTP checks, SHA-256 hashes, `ffprobe` stream checks, and watch-with-sound review).
-- **Preserve originals:** Original masters are archived read-only before any repair or platform swap.
+Human authorization governs publishing, deletion, account changes and spending. Preserve original masters, verify results natively, distinguish technical checks from human judgment, and never substitute an unsupported claim for a verified fact.
 
-No real names, faces, or personal locations. The brand is the byline.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+The brand is the byline. No private credentials, personal identifying details, unpublished editorial materials or confidential evaluation tasks are included.
