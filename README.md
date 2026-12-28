@@ -1,8 +1,21 @@
-# The Doll Files — AI-native political intelligence & multimedia
+# The Doll Files
+### Independent media founder · AI workflow designer · Grok Bot evaluator
 
-I am an independent founder, AI workflow designer and professional AI evaluator. I build operating systems for a real publication: setting editorial direction, defining agent tasks, specifying requirements, testing outputs, and maintaining approval and verification gates. The code and scripts here are AI-assisted, developed under my direction.
+I run an independent political intelligence and multimedia publication covering Latin American politics, institutional power and technology.
 
-The Doll Files covers Latin American politics, institutional power, sovereignty and technology. I use Grok Bot alongside other AI systems for research, audiovisual production, browser-based release operations and technical verification.
+I use Grok Bot to build and operate production workflows across research, audiovisual quality control, publishing and verification. As a nontechnical founder and professional AI evaluator, I design workflows, test agent behavior and document failures under real operating conditions.
+
+### Built with Grok
+
+- **[Audiovisual inspection and repair utility](https://github.com/TheDollFiles/tdf-newsroom/blob/main/scripts/audio_qc_and_repair.sh)** — An AI-assisted FFmpeg tool for detecting audio defects, repairing localized glitches and preserving original video streams.
+- **[Eight documented Grok Bot issues](https://github.com/TheDollFiles/grok-bot-feedback)** — Operational failures, expected behavior, supporting evidence and proposed improvements.
+- **[Agent-operated newsroom](https://github.com/TheDollFiles/tdf-newsroom)** — Multi-platform production workflows with human approval, privacy safeguards and release verification.
+
+### What I'm building next
+
+A reproducible evaluation system for autonomous agents working inside a real media business, measuring task completion, account integrity, recovery from failures, evidence quality and operational costs.
+
+My objective is to help make autonomous AI dependable enough to run an independent publication at scale.
 
 ## Shipped work
 
